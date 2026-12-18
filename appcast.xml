@@ -3,6 +3,15 @@
   <channel>
     <title>Lebase</title>
     <item>
+      <title>Lebase 0.10.1</title>
+      <pubDate>Fri, 18 Dec 2026 12:09:21 +0000</pubDate>
+      <sparkle:version>582</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Менше хибних помилок: протухлий вхід, синк з GitHub і перше налаштування поводяться спокійніше.]]></description>
+      <enclosure url="https://github.com/letrams/lebase-releases/releases/download/v0.10.1/Lebase-0.10.1-582.zip" sparkle:edSignature="VD09HYF3epqRe9NXMDsQH8vuoaDqC0mIlnm3k8H5a68bZDb9eeHMlxkavzjempWMZfjXS4Wb3YcbbGR+GfiECQ==" length="18996011" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Lebase 0.10.0</title>
       <pubDate>Fri, 18 Dec 2026 10:17:13 +0000</pubDate>
       <sparkle:version>576</sparkle:version>
